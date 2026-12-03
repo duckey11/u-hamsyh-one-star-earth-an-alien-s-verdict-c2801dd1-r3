@@ -11,7 +11,7 @@ import os
 ENTRY = (
     "Booked Earth for the free Wi-Fi everywhere and spent the trip in a cafe "
     "watching one loading wheel spin, then paid $6 for bottled tap water. "
-    "The hotel's free breakfast was a single banana guarded by a man in a "
+    "The hotel's free breakfast was a sad banana guarded by a man in a "
     "suit: one star, never returning."
 )
 
